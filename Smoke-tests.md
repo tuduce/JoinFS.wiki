@@ -12,5 +12,5 @@
 ## Model matching
 - Model substitution in the aircraft dialog
 - Revert to original model in the aircraft dialog
-- Substitution appears in the model matching dialog
+- Substitution made in the aircraft dialog appears in the model matching dialog
 - Substitution can be deleted from the model matching dialog
