@@ -14,3 +14,7 @@
 - Revert to original model in the aircraft dialog
 - Substitution made in the aircraft dialog appears in the model matching dialog
 - Substitution can be deleted from the model matching dialog
+
+## Release specific
+- Functionality of release-specific issues
+- Corner-cases of release-specific issues
