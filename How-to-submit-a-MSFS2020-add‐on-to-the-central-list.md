@@ -16,11 +16,11 @@ To add a new add-on to the list, please follow the instructions below to collect
 5. Filter for your Add-On (example here is the FN-333 riviera):
 <img width="335" alt="Aircraft Selector" src="https://github.com/user-attachments/assets/8d760d13-82c3-4369-bdd3-83c8cff36119" />
 
-6. Take a screenshot (just as above).
+6. Take a screenshot (just as above). Make Sure the text is clearly readable and unambiguous.
 
 7. Send Us The data:
 
-a. Either just the screenshot of the aircraft Selector, and we can take care of the rest. Make Sure the text is clearly readable and unambiguous.
+a. Either just the screenshot of the aircraft Selector, and we can take care of the rest. 
 
 OR
 
@@ -34,7 +34,7 @@ Notes on each clumn:
 3. `Add-On publisher` You can find it the in the aircraft selector as well, in Blue characters.
 4. `Aircraft type`, e.g. A340, C-160 Transall, etc.
 5. `Livery / Variation` e.g. Lufthansa, Skis, or "default" if none applies.
-6 . just `0`.
+6. just `0`.
 7. `TypeRole`. One of the following:
 `SingleProp`
 `TwinProp`
