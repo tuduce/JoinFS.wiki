@@ -26,9 +26,9 @@ OR
 
 b. Fill in a table with the following data:
 
-`Add-On Name [+] Title from aircraft Selector [+] Add-On Publisher [+] Aircraft Type [+] Livery / Variation [+] 0 [+] TypeRole`
+`Add-On Name` [+] `Title from aircraft Selector` [+] `Add-On Publisher` [+] `Aircraft Type` [+] `Livery / Variation` [+] `0` [+] `TypeRole`
 
-Notes on each clumn:
+Notes on each column:
 1. `Add-On Name` must be the same for all entries in the same Add-On
 2. `Title` from Aircraft Selector must be EXACT. Otherwise the Add-On will not load
 3. `Add-On publisher` You can find it the in the aircraft selector as well, in Blue characters.
