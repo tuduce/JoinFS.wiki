@@ -81,7 +81,7 @@ Each line of this file contains the following information of all your addons as 
 
 2. To do this, you will have to delete the addons not relevant to your submission or if you prefer copy-paste only the addons you want to submit into another working text file and add a first line that will constitute your header (see image below)
 
-![Ecran001](https://imaginairvirtuel.qc.ca/download/tutogeorges/Ecran002.PNG)
+![ecran_001](https://imaginairvirtuel.qc.ca/download/tutogeorges/Ecran001.PNG)
 
 3. You can build your table by opening this text file with Excel, in front of the "Text Import Wizard - step 1" window, check "Delimited" and "My data has headers."
 
