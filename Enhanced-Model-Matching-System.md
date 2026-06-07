@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This functionality was removed from version 26.2 onward, due to the costs of model enhancing.
+
 # Overview
 
 Model matching across different flight simulators has always been one of the major challenges for JoinFS, the multiplayer application enabling pilots from different simulators to fly together.
