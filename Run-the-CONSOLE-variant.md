@@ -7,7 +7,7 @@ dotnet .\JoinFS\bin\CONSOLE\net8.0\JoinFS-CONSOLE.dll --create --hub --hubname "
 
 ## Docker
 
-The CONSOLE build is published automatically to Docker Hub as [`tuduce/joinfs-console`](https://hub.docker.com/r/tuduce/joinfs-console) on every push to `main` (`:latest`) and on every version tag (`:1.2.3`).
+The CONSOLE build is published automatically to Docker Hub as [`joinfs/joinfs-console`](https://hub.docker.com/r/joinfs/joinfs-console) on every push to `main` (`:latest`) and on every version tag (`:1.2.3`).
 
 The image is based on **Alpine Linux** with the .NET 8 runtime — no simulator, no GUI, no UI translations. Roughly 100–120 MB.
 
