@@ -17,7 +17,7 @@ The image is based on **Alpine Linux** with the .NET 8 runtime — no simulator,
 docker run -d \
   -p 6112:6112/udp \
   -p 8765:8765 \
-  tuduce/joinfs-console:latest \
+  joinfs/joinfs-console:latest \
   --hub \
   --hubname "My Hub" \
   --hubdomain "myhub.example.com" \
